@@ -1,6 +1,6 @@
 # Movie App
 
-A responsive movie discovery web app built with React. Users can browse popular movies, search by title, open a details popup, and see a trending section based on what other users search for and click.
+Responsive movie discovery application developed with React. Features include browsing of popular movies, searching through the movies using their names, popping up movie details, and trending movies depending on user searches and clicks.
 
 ## Features
 
